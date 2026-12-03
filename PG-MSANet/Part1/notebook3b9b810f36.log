@@ -1,0 +1,116 @@
+7.0s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.0s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.0s 3 0.00s - to python to disable frozen modules.
+7.0s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.5s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.5s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.5s 7 0.00s - to python to disable frozen modules.
+7.5s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.6s 9 /kaggle/input/datasets/dschettler8845/brats-2021-task1/BraTS2021_00495.tar
+9.6s 10 /kaggle/input/datasets/dschettler8845/brats-2021-task1/BraTS2021_00621.tar
+9.6s 11 /kaggle/input/datasets/dschettler8845/brats-2021-task1/BraTS2021_Training_Data.tar
+57.0s 12 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+57.0s 13 I0000 00:00:1795948812.992076      24 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+57.3s 14 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+57.3s 15 I0000 00:00:1795948812.992076      24 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+57.3s 16 
+57.3s 17 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+57.3s 18 I0000 00:00:1795948812.992076      24 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+59.0s 19 [PART 1: FOLDS 0-2] Device: cuda | Model: PGMSANet3D | Patch: (128, 128, 128) | Batch: 1 (Accum: 2) | AMP(FP16): True
+59.1s 20 Opening training archive: /kaggle/input/datasets/dschettler8845/brats-2021-task1/BraTS2021_Training_Data.tar (12.48 GB)...
+322.9s 21 Extracted strictly 300 complete patient folders (0 buffer).
+323.0s 22 Computing tumour stratification labels (ET presence + WT volume tertiles)...
+349.2s 23 One-time preloading normalized volumes & tumor foreground coordinates...
+1446.3s 24 Preload complete (normalized volumes & foreground indices ready).
+1446.3s 25 
+1446.3s 26 Starting Part 1 Stratified Training for PGMSANet3D: Folds 0 to 2 (Patch=(128, 128, 128), AMP=True, Epochs=30, Patience=6)...
+1446.3s 27 
+1446.3s 28 ==================== [PGMSANet3D] STRATIFIED FOLD 0 / 4 ====================
+1731.9s 29 Fold 0 | Ep 01/30 (285.3s) | TrLoss: 0.7553 | ValLoss: 0.6698 | ValAcc: 98.94% | MeanDice: 0.6967 (WT:0.7658, TC:0.6930, ET:0.6314) [NEW GLOBAL BEST]
+2016.8s 30 Fold 0 | Ep 02/30 (285.0s) | TrLoss: 0.5572 | ValLoss: 0.4539 | ValAcc: 99.09% | MeanDice: 0.7391 (WT:0.8721, TC:0.6715, ET:0.6737) [NEW GLOBAL BEST]
+2302.5s 31 Fold 0 | Ep 03/30 (285.6s) | TrLoss: 0.3629 | ValLoss: 0.2965 | ValAcc: 99.21% | MeanDice: 0.7229 (WT:0.8301, TC:0.7000, ET:0.6386)
+2585.9s 32 Fold 0 | Ep 04/30 (283.4s) | TrLoss: 0.2283 | ValLoss: 0.1784 | ValAcc: 99.43% | MeanDice: 0.8123 (WT:0.8915, TC:0.7764, ET:0.7692) [NEW GLOBAL BEST]
+2871.7s 33 Fold 0 | Ep 05/30 (285.8s) | TrLoss: 0.1444 | ValLoss: 0.1210 | ValAcc: 99.46% | MeanDice: 0.8104 (WT:0.8803, TC:0.7663, ET:0.7847)
+3159.3s 34 Fold 0 | Ep 06/30 (287.4s) | TrLoss: 0.1225 | ValLoss: 0.1155 | ValAcc: 99.55% | MeanDice: 0.8345 (WT:0.9030, TC:0.7918, ET:0.8088) [NEW GLOBAL BEST]
+3446.0s 35 Fold 0 | Ep 07/30 (286.8s) | TrLoss: 0.1083 | ValLoss: 0.1095 | ValAcc: 99.54% | MeanDice: 0.8333 (WT:0.8890, TC:0.7963, ET:0.8147)
+3731.5s 36 Fold 0 | Ep 08/30 (285.6s) | TrLoss: 0.0934 | ValLoss: 0.0977 | ValAcc: 99.56% | MeanDice: 0.8365 (WT:0.8885, TC:0.8092, ET:0.8119) [NEW GLOBAL BEST]
+4017.6s 37 Fold 0 | Ep 09/30 (286.0s) | TrLoss: 0.0888 | ValLoss: 0.0836 | ValAcc: 99.62% | MeanDice: 0.8723 (WT:0.9202, TC:0.8461, ET:0.8507) [NEW GLOBAL BEST]
+4304.2s 38 Fold 0 | Ep 10/30 (286.6s) | TrLoss: 0.0866 | ValLoss: 0.0906 | ValAcc: 99.61% | MeanDice: 0.8460 (WT:0.8890, TC:0.8231, ET:0.8257)
+4589.0s 39 Fold 0 | Ep 11/30 (284.8s) | TrLoss: 0.0818 | ValLoss: 0.0773 | ValAcc: 99.61% | MeanDice: 0.8639 (WT:0.9204, TC:0.8241, ET:0.8473)
+4874.0s 40 Fold 0 | Ep 12/30 (285.0s) | TrLoss: 0.0756 | ValLoss: 0.0805 | ValAcc: 99.50% | MeanDice: 0.8388 (WT:0.9179, TC:0.7857, ET:0.8129)
+5158.3s 41 Fold 0 | Ep 13/30 (284.2s) | TrLoss: 0.0749 | ValLoss: 0.0818 | ValAcc: 99.65% | MeanDice: 0.8613 (WT:0.9137, TC:0.8277, ET:0.8425)
+5441.0s 42 Fold 0 | Ep 14/30 (282.7s) | TrLoss: 0.0682 | ValLoss: 0.0781 | ValAcc: 99.65% | MeanDice: 0.8639 (WT:0.9068, TC:0.8411, ET:0.8437)
+5722.6s 43 Fold 0 | Ep 15/30 (281.6s) | TrLoss: 0.0667 | ValLoss: 0.0758 | ValAcc: 99.67% | MeanDice: 0.8709 (WT:0.9137, TC:0.8514, ET:0.8476)
+5722.6s 44 --> Early stopping triggered at Epoch 15 (No improvement for 6 epochs)
+5722.6s 45 
+5722.6s 46 ==================== [PGMSANet3D] STRATIFIED FOLD 1 / 4 ====================
+6004.7s 47 Fold 1 | Ep 01/30 (282.1s) | TrLoss: 0.7206 | ValLoss: 0.6324 | ValAcc: 98.30% | MeanDice: 0.6252 (WT:0.8060, TC:0.6819, ET:0.3877) [NEW BEST]
+6291.3s 48 Fold 1 | Ep 02/30 (286.6s) | TrLoss: 0.5160 | ValLoss: 0.4081 | ValAcc: 98.89% | MeanDice: 0.7106 (WT:0.8929, TC:0.6996, ET:0.5392) [NEW BEST]
+6581.0s 49 Fold 1 | Ep 03/30 (289.7s) | TrLoss: 0.3106 | ValLoss: 0.2076 | ValAcc: 99.25% | MeanDice: 0.7836 (WT:0.9026, TC:0.7661, ET:0.6823) [NEW BEST]
+6868.1s 50 Fold 1 | Ep 04/30 (287.1s) | TrLoss: 0.1761 | ValLoss: 0.1317 | ValAcc: 99.44% | MeanDice: 0.8227 (WT:0.9069, TC:0.7909, ET:0.7705) [NEW BEST]
+7154.9s 51 Fold 1 | Ep 05/30 (286.8s) | TrLoss: 0.1308 | ValLoss: 0.1266 | ValAcc: 99.39% | MeanDice: 0.8013 (WT:0.8569, TC:0.7738, ET:0.7731)
+7443.3s 52 Fold 1 | Ep 06/30 (288.3s) | TrLoss: 0.1139 | ValLoss: 0.1040 | ValAcc: 99.43% | MeanDice: 0.8220 (WT:0.8849, TC:0.7895, ET:0.7917)
+7730.1s 53 Fold 1 | Ep 07/30 (286.8s) | TrLoss: 0.1029 | ValLoss: 0.0861 | ValAcc: 99.47% | MeanDice: 0.8441 (WT:0.9103, TC:0.8024, ET:0.8197) [NEW BEST]
+8018.0s 54 Fold 1 | Ep 08/30 (287.9s) | TrLoss: 0.0913 | ValLoss: 0.0805 | ValAcc: 99.53% | MeanDice: 0.8608 (WT:0.9181, TC:0.8405, ET:0.8237) [NEW BEST]
+8304.2s 55 Fold 1 | Ep 09/30 (286.1s) | TrLoss: 0.0989 | ValLoss: 0.0884 | ValAcc: 99.55% | MeanDice: 0.8462 (WT:0.9051, TC:0.8210, ET:0.8125)
+8598.6s 56 Fold 1 | Ep 10/30 (294.4s) | TrLoss: 0.0828 | ValLoss: 0.0727 | ValAcc: 99.55% | MeanDice: 0.8691 (WT:0.9169, TC:0.8607, ET:0.8297) [NEW BEST]
+8887.8s 57 Fold 1 | Ep 11/30 (289.2s) | TrLoss: 0.0791 | ValLoss: 0.0753 | ValAcc: 99.58% | MeanDice: 0.8705 (WT:0.9212, TC:0.8616, ET:0.8288) [NEW BEST]
+9175.8s 58 Fold 1 | Ep 12/30 (288.0s) | TrLoss: 0.0765 | ValLoss: 0.0721 | ValAcc: 99.52% | MeanDice: 0.8670 (WT:0.9080, TC:0.8541, ET:0.8390)
+9463.5s 59 Fold 1 | Ep 13/30 (287.8s) | TrLoss: 0.0748 | ValLoss: 0.0740 | ValAcc: 99.56% | MeanDice: 0.8688 (WT:0.9183, TC:0.8546, ET:0.8336)
+9749.7s 60 Fold 1 | Ep 14/30 (286.1s) | TrLoss: 0.0727 | ValLoss: 0.0664 | ValAcc: 99.59% | MeanDice: 0.8799 (WT:0.9196, TC:0.8691, ET:0.8510) [NEW GLOBAL BEST]
+10036.4s 61 Fold 1 | Ep 15/30 (286.7s) | TrLoss: 0.0718 | ValLoss: 0.0707 | ValAcc: 99.61% | MeanDice: 0.8757 (WT:0.9191, TC:0.8621, ET:0.8458)
+10322.3s 62 Fold 1 | Ep 16/30 (285.9s) | TrLoss: 0.0702 | ValLoss: 0.0630 | ValAcc: 99.63% | MeanDice: 0.8891 (WT:0.9245, TC:0.8861, ET:0.8566) [NEW GLOBAL BEST]
+10607.7s 63 Fold 1 | Ep 17/30 (285.4s) | TrLoss: 0.0721 | ValLoss: 0.0741 | ValAcc: 99.41% | MeanDice: 0.8483 (WT:0.9016, TC:0.8239, ET:0.8194)
+10892.0s 64 Fold 1 | Ep 18/30 (284.3s) | TrLoss: 0.0696 | ValLoss: 0.0666 | ValAcc: 99.61% | MeanDice: 0.8817 (WT:0.9199, TC:0.8813, ET:0.8438)
+11178.1s 65 Fold 1 | Ep 19/30 (286.1s) | TrLoss: 0.0663 | ValLoss: 0.0598 | ValAcc: 99.58% | MeanDice: 0.8818 (WT:0.9173, TC:0.8807, ET:0.8473)
+11463.5s 66 Fold 1 | Ep 20/30 (285.4s) | TrLoss: 0.0618 | ValLoss: 0.0609 | ValAcc: 99.60% | MeanDice: 0.8821 (WT:0.9258, TC:0.8826, ET:0.8380)
+11749.2s 67 Fold 1 | Ep 21/30 (285.7s) | TrLoss: 0.0574 | ValLoss: 0.0604 | ValAcc: 99.56% | MeanDice: 0.8823 (WT:0.9158, TC:0.8805, ET:0.8507)
+12034.4s 68 Fold 1 | Ep 22/30 (285.2s) | TrLoss: 0.0590 | ValLoss: 0.0605 | ValAcc: 99.57% | MeanDice: 0.8873 (WT:0.9183, TC:0.8864, ET:0.8571)
+12034.4s 69 --> Early stopping triggered at Epoch 22 (No improvement for 6 epochs)
+12034.4s 70 
+12034.4s 71 ==================== [PGMSANet3D] STRATIFIED FOLD 2 / 4 ====================
+12319.4s 72 Fold 2 | Ep 01/30 (284.9s) | TrLoss: 0.7341 | ValLoss: 0.6250 | ValAcc: 96.58% | MeanDice: 0.2966 (WT:0.4694, TC:0.4203, ET:0.0000) [NEW BEST]
+12603.2s 73 Fold 2 | Ep 02/30 (283.8s) | TrLoss: 0.5311 | ValLoss: 0.4066 | ValAcc: 98.93% | MeanDice: 0.6736 (WT:0.8343, TC:0.5723, ET:0.6142) [NEW BEST]
+12888.2s 74 Fold 2 | Ep 03/30 (285.0s) | TrLoss: 0.3101 | ValLoss: 0.2554 | ValAcc: 98.61% | MeanDice: 0.6290 (WT:0.7910, TC:0.5141, ET:0.5820)
+13173.2s 75 Fold 2 | Ep 04/30 (285.0s) | TrLoss: 0.1799 | ValLoss: 0.1737 | ValAcc: 99.32% | MeanDice: 0.7424 (WT:0.8313, TC:0.7162, ET:0.6798) [NEW BEST]
+13459.1s 76 Fold 2 | Ep 05/30 (285.9s) | TrLoss: 0.1305 | ValLoss: 0.1627 | ValAcc: 99.34% | MeanDice: 0.7568 (WT:0.7968, TC:0.7390, ET:0.7347) [NEW BEST]
+13745.6s 77 Fold 2 | Ep 06/30 (286.5s) | TrLoss: 0.1120 | ValLoss: 0.1580 | ValAcc: 99.35% | MeanDice: 0.7546 (WT:0.8275, TC:0.7145, ET:0.7219)
+14032.8s 78 Fold 2 | Ep 07/30 (287.3s) | TrLoss: 0.0972 | ValLoss: 0.1438 | ValAcc: 99.43% | MeanDice: 0.7712 (WT:0.8357, TC:0.7432, ET:0.7346) [NEW BEST]
+14319.2s 79 Fold 2 | Ep 08/30 (286.4s) | TrLoss: 0.0950 | ValLoss: 0.1423 | ValAcc: 99.36% | MeanDice: 0.7565 (WT:0.8127, TC:0.7371, ET:0.7196)
+14605.6s 80 Fold 2 | Ep 09/30 (286.4s) | TrLoss: 0.0907 | ValLoss: 0.1151 | ValAcc: 99.41% | MeanDice: 0.7949 (WT:0.8742, TC:0.7482, ET:0.7623) [NEW BEST]
+14891.7s 81 Fold 2 | Ep 10/30 (286.1s) | TrLoss: 0.0821 | ValLoss: 0.1246 | ValAcc: 99.47% | MeanDice: 0.7964 (WT:0.8713, TC:0.7632, ET:0.7547) [NEW BEST]
+15178.1s 82 Fold 2 | Ep 11/30 (286.4s) | TrLoss: 0.0785 | ValLoss: 0.1147 | ValAcc: 99.48% | MeanDice: 0.8080 (WT:0.8672, TC:0.7862, ET:0.7705) [NEW BEST]
+15463.1s 83 Fold 2 | Ep 12/30 (285.1s) | TrLoss: 0.0806 | ValLoss: 0.1132 | ValAcc: 99.40% | MeanDice: 0.7907 (WT:0.8675, TC:0.7756, ET:0.7289)
+15747.8s 84 Fold 2 | Ep 13/30 (284.7s) | TrLoss: 0.0727 | ValLoss: 0.1213 | ValAcc: 99.48% | MeanDice: 0.7997 (WT:0.8548, TC:0.7792, ET:0.7650)
+16031.2s 85 Fold 2 | Ep 14/30 (283.4s) | TrLoss: 0.0717 | ValLoss: 0.1094 | ValAcc: 99.38% | MeanDice: 0.7910 (WT:0.8403, TC:0.7767, ET:0.7559)
+16313.9s 86 Fold 2 | Ep 15/30 (282.7s) | TrLoss: 0.0743 | ValLoss: 0.1174 | ValAcc: 99.50% | MeanDice: 0.8023 (WT:0.8528, TC:0.7841, ET:0.7699)
+16604.8s 87 Fold 2 | Ep 16/30 (290.9s) | TrLoss: 0.0656 | ValLoss: 0.1005 | ValAcc: 99.53% | MeanDice: 0.8279 (WT:0.8817, TC:0.8175, ET:0.7845) [NEW BEST]
+16893.9s 88 Fold 2 | Ep 17/30 (289.1s) | TrLoss: 0.0641 | ValLoss: 0.1088 | ValAcc: 99.52% | MeanDice: 0.8172 (WT:0.8727, TC:0.7986, ET:0.7802)
+17183.0s 89 Fold 2 | Ep 18/30 (289.1s) | TrLoss: 0.0639 | ValLoss: 0.0988 | ValAcc: 99.53% | MeanDice: 0.8298 (WT:0.8858, TC:0.8142, ET:0.7894) [NEW BEST]
+17472.0s 90 Fold 2 | Ep 19/30 (289.0s) | TrLoss: 0.0600 | ValLoss: 0.1022 | ValAcc: 99.50% | MeanDice: 0.8201 (WT:0.8740, TC:0.8071, ET:0.7793)
+17760.7s 91 Fold 2 | Ep 20/30 (288.7s) | TrLoss: 0.0600 | ValLoss: 0.1012 | ValAcc: 99.53% | MeanDice: 0.8314 (WT:0.8978, TC:0.8059, ET:0.7905) [NEW BEST]
+18049.6s 92 Fold 2 | Ep 21/30 (288.9s) | TrLoss: 0.0589 | ValLoss: 0.0995 | ValAcc: 99.55% | MeanDice: 0.8282 (WT:0.8807, TC:0.8140, ET:0.7899)
+18336.4s 93 Fold 2 | Ep 22/30 (286.9s) | TrLoss: 0.0570 | ValLoss: 0.1061 | ValAcc: 99.55% | MeanDice: 0.8215 (WT:0.8794, TC:0.8009, ET:0.7843)
+18624.3s 94 Fold 2 | Ep 23/30 (287.9s) | TrLoss: 0.0587 | ValLoss: 0.1038 | ValAcc: 99.56% | MeanDice: 0.8239 (WT:0.8837, TC:0.8053, ET:0.7827)
+18915.8s 95 Fold 2 | Ep 24/30 (291.5s) | TrLoss: 0.0568 | ValLoss: 0.0956 | ValAcc: 99.53% | MeanDice: 0.8309 (WT:0.8853, TC:0.8124, ET:0.7951)
+19208.7s 96 Fold 2 | Ep 25/30 (292.9s) | TrLoss: 0.0547 | ValLoss: 0.1024 | ValAcc: 99.56% | MeanDice: 0.8287 (WT:0.8807, TC:0.8143, ET:0.7912)
+19500.7s 97 Fold 2 | Ep 26/30 (292.0s) | TrLoss: 0.0539 | ValLoss: 0.0960 | ValAcc: 99.57% | MeanDice: 0.8360 (WT:0.8907, TC:0.8192, ET:0.7981) [NEW BEST]
+19793.3s 98 Fold 2 | Ep 27/30 (292.6s) | TrLoss: 0.0530 | ValLoss: 0.0965 | ValAcc: 99.55% | MeanDice: 0.8314 (WT:0.8917, TC:0.8158, ET:0.7868)
+20086.1s 99 Fold 2 | Ep 28/30 (292.9s) | TrLoss: 0.0536 | ValLoss: 0.0948 | ValAcc: 99.57% | MeanDice: 0.8376 (WT:0.8921, TC:0.8231, ET:0.7975) [NEW BEST]
+20379.3s 100 Fold 2 | Ep 29/30 (293.2s) | TrLoss: 0.0518 | ValLoss: 0.0953 | ValAcc: 99.56% | MeanDice: 0.8349 (WT:0.8856, TC:0.8204, ET:0.7988)
+20672.5s 101 Fold 2 | Ep 30/30 (293.1s) | TrLoss: 0.0535 | ValLoss: 0.0880 | ValAcc: 99.58% | MeanDice: 0.8478 (WT:0.8992, TC:0.8355, ET:0.8085) [NEW BEST]
+20673.0s 102 
+20673.0s 103 ================================================================================
+20673.0s 104 PART 1 COMPLETE FOR PGMSANet3D (FOLDS 0, 1, 2) IN 5.34 HOURS!
+20673.0s 105 Saved Checkpoints: ['pgmsanet3d_best_global.pt', 'pgmsanet3d_fold0_best.pt', 'pgmsanet3d_fold1_best.pt', 'pgmsanet3d_fold2_best.pt']
+20673.0s 106 Saved Tables: ['Table_1A_Part1_Folds0to2.csv', 'cohort_audit_full.csv', 'part1_timing.json', 'patient_split_manifest.csv', 'training_curves.csv']
+20673.0s 107 NEXT STEP: Open Notebook 2, attach BRaTS 2021 + this Notebook Output via '+ Add Input', and run PART 2!
+20673.0s 108 ================================================================================
+20678.2s 109 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+20678.2s 110 cells[i][c] = re.sub('\\\\\|', '|', cell)
+20678.4s 111 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+20678.4s 112 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+20679.2s 113 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+20679.4s 114 [NbConvertApp] Writing 854967 bytes to __notebook__.ipynb
+20682.1s 115 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+20682.9s 116 [NbConvertApp] Writing 1081093 bytes to __results__.html

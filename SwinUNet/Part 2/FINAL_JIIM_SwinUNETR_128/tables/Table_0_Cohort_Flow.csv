@@ -1,0 +1,8 @@
+Stage,Count
+1. Total Discovered Cases in Training Archive,1251
+2. Duplicate Folders Removed,0
+3. Incomplete Folders (<5 NIfTI) Excluded,0
+4. Eligible Complete BraTS 2021 Cases,1251
+"5. Selected Study Cohort (Exact Extraction, 0 Buffer)",300
+"6. Stratified Development Pool (5-Fold CV, 85%)",255
+7. Stratified Locked Internal Test Set (15%),45

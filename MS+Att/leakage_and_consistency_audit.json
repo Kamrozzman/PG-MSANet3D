@@ -1,0 +1,23 @@
+{
+    "model": "MSAtt3D",
+    "precision": "AMP (FP16)",
+    "patch_size_train_val": [
+        128,
+        128,
+        128
+    ],
+    "test_mode": "Full-Volume Sliding Window Inference",
+    "batch_size": 1,
+    "grad_accum_steps": 2,
+    "cohort_total": 300,
+    "buffer_cases": 0,
+    "epochs": 30,
+    "patience": 6,
+    "dev_cases": 255,
+    "locked_test_cases": 45,
+    "validation_strategy": "Static Stratified 5-Fold CV + Stratified Locked Hold-Out",
+    "patient_overlap": 0,
+    "ground_truth_accessed_during_inference": false,
+    "predicted_nifti_count": 45,
+    "checkpoint_sha256": "6a4b90c42a78c0307225c8c7861f0b3b6ada8d40652fa1144d7080632de6102d"
+}

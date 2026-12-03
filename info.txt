@@ -1,0 +1,38 @@
+Where the combined model is better, and where it isn't (128³ data):
+
+Comparison	Full model vs single and pair variants	Your data
+Cross-validation mean Dice	Better than PG-only, Att-only, PG+Att and PG+MS	0.8683 vs 0.8560–0.8651
+	Worse than MS-only and MS+Att	0.8683 vs 0.8773 and 0.8715
+Stability across folds	Best of all 7 variants	SD 0.0159 vs 0.0259–0.0352
+Missing T1 scan	Best of all 11 models	0.8641 vs ≤ 0.8478
+Locked test Dice	Lowest of the 7 variants	0.8573 vs 0.8632–0.8721
+
+
+Use the results you can defend:
+
+It significantly beats 3D U-Net, nnU-Net and SwinUNETR, by +0.023 to +0.058 mean Dice.
+It is 17 times smaller than SwinUNETR, and its boundary error (HD95) is about 34 mm lower.
+It is the most stable of the seven variants across folds.
+It is the most robust of all eleven models when the T1 scan is missing.
+It has the highest whole-tumour precision and the fewest false-positive voxels.x
+
+Treat the ablation result as a finding, not a failure.
+Combining the three modules improved stability and robustness, but not peak Dice. A likely reason is that the prior and the attention both re-weight features, so stacked together they overlap. This gives clear future work:
+
+supervise the prior maps with a direct loss;
+use the modules selectively instead of in every stage;
+train longer, on more data.
+
+Table
+Model	CV Dice	Test Dice	HD95	Surface Dice	Sensitivity	Precision	Dice without T1	Parameters	Average rank	Overall
+MS-only	2	3	1	3	5	5	5	2	3.25	1
+MedNeXt (3D)	1	1	9	1	2	7	8	1	3.75	2
+MS+Att	3	6	4	4	6	3	2	3	3.88	3
+Att-only	10	2	2	2	3	9	3	7	4.75	4
+PG-only	8	4	5	5	7	1	6	8	5.50	5
+PG+MS	7	7	3	7	9	4	4	4	5.62	6
+PGMSANet 3D	5	8	8	8	8	6	1	5	6.12	7
+PG+Att	9	5	7	6	10	2	7	9	6.88	8
+3D U-Net	11	9	6	9	11	8	9	6	8.62	9
+SwinUNETR	4	11	10	11	1	11	10	11	8.62	9
+nnU-Net (3D)	6	10	11	10	4	10	11	10	9.00	11

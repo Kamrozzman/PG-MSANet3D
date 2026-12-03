@@ -1,0 +1,6 @@
+Check_Item,Value
+Extracted vs Active Study Cohort,Strictly 300 cases extracted and used (0 buffer cases)
+Static Seed & Deterministic Split Lock,"SEED=42, StratifiedShuffleSplit + StratifiedKFold"
+Development Case Usage (n=255),Each patient used 4 times in Train and 1 time in Val across 5 folds
+Locked Test Case Usage (n=45),"Each patient used 0 times in Train, 0 times in Val, and 1 time in Locked Test"
+Duplicate Patient IDs Across Splits,0 duplicates

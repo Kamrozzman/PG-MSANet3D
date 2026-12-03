@@ -1,0 +1,13 @@
+Model Name: MSAtt3D (Multi-Scale + Attention Ablation)
+Cohort Size: 300 (255 Stratified Dev / 45 Stratified Locked Test)
+Patch Size (Train & Val): (128, 128, 128)
+Test Evaluation: Full-Volume Sliding Window Inference
+Precision: AMP (FP16)
+Batch Size: 1 | Grad Accum Steps: 2
+Epochs: 30 | Patience: 6
+Seed: 42
+Python: 3.13.16
+OS: Linux-6.18.55+-x86_64-with-glibc2.39
+PyTorch: 2.11.0+cu130
+MONAI: 1.6.2
+GPU: Tesla T4

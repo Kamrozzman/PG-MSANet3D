@@ -1,0 +1,2 @@
+Model,Params (M),FLOPs (G),Checkpoint (MB),Peak GPU Mem (MB),FullVol GPU Latency (s),FullVol End-to-End (s)
+SwinUNETR,18.152,438.96,77.25,10857.7,7.78,10.29

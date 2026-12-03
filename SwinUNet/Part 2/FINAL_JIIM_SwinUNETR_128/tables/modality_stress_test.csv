@@ -1,0 +1,5 @@
+Model,Stress_Condition,WT_Dice,TC_Dice,ET_Dice,Mean_Dice
+SwinUNETR,Clean_Baseline,0.7654,0.8173,0.7994,0.794
+SwinUNETR,Gaussian_Noise_std0.15,0.7727,0.8184,0.8002,0.7971
+SwinUNETR,Missing_T1_ZeroFill,0.6747,0.6805,0.6672,0.6741
+SwinUNETR,Missing_T2_ZeroFill,0.641,0.6733,0.738,0.6841
